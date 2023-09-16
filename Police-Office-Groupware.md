@@ -3,5 +3,15 @@
 
 ## 📝사건 등록
 
-https://github.com/Devinky/PoliceOffice_Groupware/assets/59549070/0bc10aef-602f-4afb-a9ce-ff395c08bbc5
+![허인경_사건등록](https://github.com/Devinky/PoliceOffice_Groupware/assets/59549070/3f0d2016-7475-4ab5-85e2-6e4e4551b46a)
 
+### ▶ 핵심 정리
+- 받는 데이터
+1. 사건 현장을 담은 사진 파일
+2. 사건이 일어난 장소를 카카오맵 API를 이용하여 입력
+3. 발생 일시
+4. 사건 분류
+5. 담당 경관
+6. 관련인(사건을 일으킨 장본인)
+7. 해결 여부 구분
+8. 상세사항
