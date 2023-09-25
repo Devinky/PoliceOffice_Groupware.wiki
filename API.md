@@ -24,7 +24,7 @@
 > **CheckPoint** <br>
 > 1. 받아온 날짜 데이터는 API 호출 규격에 맞게 파싱한다
 > 2. API 호출은 Ajax를 사용한다
-> 3. 호출된 데이터는 트리 구조를 가진 XML 데이터로, 원하는 데이터만을 뽑아내기 위해 파싱 과정을 거친다
+> 3. 호출된 데이터는 트리 구조를 가진 XML 데이터로, 원하는 데이터만을 뽑아내기 위해 파싱 과정을 거친다 <br>
 👇 
 ![image](https://github.com/Devinky/PoliceOffice_Groupware/assets/59549070/bf3dc96d-070a-49d7-a395-004729ee65be)
 
